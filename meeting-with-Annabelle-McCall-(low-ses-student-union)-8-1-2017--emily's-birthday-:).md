@@ -17,3 +17,13 @@
     * we need to point students to the faculty that can help them when they need money and resources (books, scholarships)
 2. Administration of their group and how members keep in touch
 3. Administration of resources and donations
+
+**Meeting Notes** 
+1. Low SES is trying to open a business office to handle student body funds and distribute them
+    * we want students and alums to donate this big fund
+2. resources to put on the app
+    * food bank
+    * reedies4reedies
+    * what offices through the school help with donations for books/scholarships/whatnot
+    * social justice fund! (melissa?)
+    * mrc
